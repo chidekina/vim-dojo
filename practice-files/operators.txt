@@ -1,0 +1,77 @@
+OPERATORS + MOTIONS PRACTICE
+=============================
+
+EXERCISE 1: Delete Motions (d + motion)
+
+Delete to end of line (d$): Keep this | delete everything after the pipe
+Delete to start of line (d0): delete this part | keep this
+Delete word (dw): delete1 delete2 keep_this keep_that
+Delete 3 words (d3w): one two three keep this
+Delete to character (dt"): delete until quote "keep this"
+
+
+EXERCISE 2: Change Motions (c + motion)
+
+Change word (cw): CHANGE keep this the same
+Change to end (c$ or C): keep this CHANGE EVERYTHING AFTER
+Change 2 words (c2w): CHANGE THESE keep the rest
+Change inside quotes (ci"): "CHANGE THIS" and "THIS TOO"
+
+
+EXERCISE 3: Yank Motions (y + motion)
+
+Yank this line and paste below (yy, p):
+This line should be duplicated.
+
+Yank word and paste (yiw, p): duplicate this keep_rest
+Yank to end (y$): copy_this_part and paste it:
+
+
+EXERCISE 4: Indent Operations (>, <, =)
+
+Indent these lines with >j or >}:
+function unindented() {
+const x = 1;
+const y = 2;
+return x + y;
+}
+
+Auto-format with =ip or =G:
+function messy(  ){
+  const x=1;
+    const y =  2;
+return x+y;
+  }
+
+
+EXERCISE 5: Case Operations (gU, gu, g~)
+
+Uppercase word (gUiw): make THIS lowercase, then uppercase
+Lowercase word (guiw): make THIS lowercase
+Toggle case (g~iw): TOGGLE this WORD
+
+
+EXERCISE 6: Combine Everything
+
+This line has ERRORS that need FIXING in multiple PLACES.
+1. Use gUiw to uppercase "errors"
+2. Use ciw to change "FIXING" to "correction"
+3. Use dw to delete "multiple"
+4. Use >> to indent the whole line
+
+
+EXERCISE 7: Count + Operator + Motion
+
+Delete 3 lines starting here (3dd):
+line 1 to delete
+line 2 to delete
+line 3 to delete
+Keep this line.
+
+Change 4 words (c4w): one two three four keep these words
+Indent 5 lines (5>>):
+line1
+line2
+line3
+line4
+line5

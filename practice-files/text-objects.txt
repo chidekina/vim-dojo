@@ -1,0 +1,77 @@
+TEXT OBJECTS PRACTICE
+=====================
+
+EXERCISE 1: Change Inner Word (ciw)
+Replace each REPLACE with "fixed":
+
+The REPLACE is broken.
+We need to REPLACE this code.
+This REPLACE should be REPLACE too.
+
+
+EXERCISE 2: Change Inside Quotes (ci" and ci')
+Change the text inside quotes:
+
+const name = "CHANGE_THIS";
+const message = 'also change this one';
+console.log("Hello, CHANGE_ME!");
+const query = `SELECT * FROM "CHANGE_TABLE"`;
+
+
+EXERCISE 3: Delete Inside Parentheses (di( or dib)
+Delete the contents inside parentheses:
+
+function process(delete these arguments) {
+  return calculate(remove all of this);
+}
+const result = transform(this should be empty);
+
+
+EXERCISE 4: Change Inside Braces (ci{ or ciB)
+Change the function bodies:
+
+function oldFunction() {
+  const x = 1;
+  const y = 2;
+  return x + y;
+}
+
+const arrow = () => {
+  console.log("replace this");
+  return null;
+};
+
+
+EXERCISE 5: Work with HTML/JSX Tags (cit, dit, cat, dat)
+Change or delete inside tags:
+
+<div>Delete this content</div>
+<span className="test">Change this text</span>
+<p>
+  This is a multi-line
+  paragraph to delete
+</p>
+
+
+EXERCISE 6: Around vs Inside (a vs i)
+Practice the difference:
+
+Delete inside quotes (keep quotes): "keep the quotes but delete this"
+Delete around quotes (remove quotes): "delete everything including quotes"
+Delete inside parens: (keep parens, delete content)
+Delete around parens: (remove parens and content)
+
+
+EXERCISE 7: Paragraph Objects (vip, dap, cip)
+Select, delete, or change paragraphs:
+
+This is the first paragraph.
+It has multiple lines.
+All part of one paragraph.
+
+This is a second paragraph.
+It is separate from the first.
+Blank lines divide paragraphs.
+
+Third paragraph here.
+Practice selecting entire paragraphs with vip.

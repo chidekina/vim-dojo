@@ -1,0 +1,52 @@
+DAILY WARMUP - Practice basic motions for 5 minutes
+====================================================
+
+LEVEL 1: Basic Movement (hjkl)
+Navigate through this grid without arrow keys:
+
+. . . . . . . . . .
+. X . . . . . X . .
+. . . . X . . . . .
+. . . X . X . . . .
+. . . . X . . . . .
+. X . . . . . . X .
+. . . . . . . . . .
+
+Move to each X, then to the next. Count your keystrokes.
+
+
+LEVEL 2: Word Movement (w, b, e)
+Navigate to each word start, don't use h/l:
+
+The quick brown fox jumps over the lazy dog.
+function calculateTotal(items, taxRate, discount) {
+const result = items.reduce((sum, item) => sum + item.price, 0);
+return result * (1 + taxRate) - discount;
+}
+
+
+LEVEL 3: Find & Till (f, t, F, T)
+Jump directly to characters:
+
+Find the [brackets] in this (line) and jump to "quotes" here.
+Navigate: email@example.com | path/to/file.txt | key=value
+
+
+LEVEL 4: Line Navigation (0, ^, $)
+Practice start/end of line:
+
+    This line has leading spaces - use ^ to go to 'T'
+This line starts at column 0 - use 0 or ^
+Jump to the end of this very long line that contains many words and goes on and on $
+
+
+LEVEL 5: Vertical Movement (gg, G, Ctrl-d, Ctrl-u)
+
+Press gg to go to top.
+Press G to go to bottom.
+Press Ctrl-d to go half page down.
+Press Ctrl-u to go half page up.
+Press 15G to go to line 15.
+Press 50% to go to middle of file.
+
+END OF WARMUP - Note your time and try to beat it tomorrow!

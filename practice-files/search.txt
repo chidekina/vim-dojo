@@ -1,0 +1,69 @@
+SEARCH AND REPLACE PRACTICE
+============================
+
+EXERCISE 1: Basic Search
+Use / to find these words: TODO, FIXME, error, warning
+
+function processData(data) {
+  // TODO: validate input
+  if (!data) {
+    console.error("error: no data provided");
+    return null;
+  }
+  // FIXME: handle edge cases
+  const result = transform(data);
+  if (result.hasError) {
+    console.warning("warning: transformation had issues");
+  }
+  // TODO: add logging
+  return result;
+}
+
+// TODO: write tests for processData
+// FIXME: error handling is incomplete
+
+
+EXERCISE 2: Word Under Cursor
+Put cursor on "error" and press * to find all occurrences:
+
+The error handler catches any error that occurs during error processing.
+Each error is logged. When an error is critical, the error manager notifies admins.
+
+
+EXERCISE 3: Substitute Single Line
+Use :s/old/new/ on each line:
+
+Replace the word old with new on this line: old old old
+Change apple to orange here: I like apple pie and apple juice.
+
+
+EXERCISE 4: Substitute Whole File
+Use :%s/old/new/g
+
+The foo function calls foo_helper which returns foo_result.
+We should rename foo to bar everywhere.
+Don't forget foo_config and foo_utils.
+
+
+EXERCISE 5: Confirm Each Replacement
+Use :%s/word/replacement/gc
+
+This word appears many times. Sometimes word is important.
+Other times word can be changed. Use y/n for each word.
+
+
+EXERCISE 6: Remove Trailing Whitespace
+Use :%s/\s\+$//g to remove trailing spaces:
+
+This line has trailing spaces
+So does this one
+And this one too
+Clean up all trailing whitespace
+
+
+EXERCISE 7: Regex Replace
+Use :%s/\d\+/NUMBER/g to replace all numbers:
+
+There are 42 items in 3 boxes.
+User ID: 12345, Order: 67890.
+Process took 150ms across 8 servers.

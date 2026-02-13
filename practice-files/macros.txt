@@ -1,0 +1,77 @@
+MACROS PRACTICE
+===============
+
+EXERCISE 1: Add Prefix to Lines
+Record: qa0i- <Esc>jq  |  Replay: @a or 5@a
+
+apple
+banana
+cherry
+date
+elderberry
+fig
+grape
+
+
+EXERCISE 2: Wrap in Quotes
+Record: qa0i"<Esc>A"<Esc>jq
+
+hello world
+foo bar
+vim is great
+practice daily
+
+
+EXERCISE 3: Convert to Array Items
+Turn lines into: "item",
+Record: qa0i"<Esc>A",<Esc>jq
+
+red
+green
+blue
+yellow
+purple
+
+
+EXERCISE 4: snake_case to camelCase
+Record: qaf_x~jq (find _, delete, uppercase next char)
+
+user_name
+first_name
+last_name
+email_address
+phone_number
+street_address
+
+
+EXERCISE 5: Create Markdown List
+Turn into: - [ ] item
+Record: qa0i- [ ] <Esc>jq
+
+Buy groceries
+Call dentist
+Review PR
+Write tests
+Update docs
+
+
+EXERCISE 6: Format Log Statements
+Turn: message
+Into: console.log("message");
+Record: qaIconsole.log("<Esc>A");<Esc>jq
+
+User logged in
+Payment processed
+Error occurred
+Session expired
+
+
+EXERCISE 7: Complex Macro - Create Object
+Turn: key value
+Into: key: "value",
+Record: qaf lcw: "<Esc>A",<Esc>jq
+
+name John
+age 30
+city NYC
+role admin

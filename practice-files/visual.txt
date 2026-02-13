@@ -1,0 +1,67 @@
+VISUAL MODE PRACTICE
+====================
+
+EXERCISE 1: Character Visual (v)
+Select "just this text" and delete: prefix just this text suffix
+
+Select inside the quotes and yank: copy "this exact phrase" somewhere
+
+
+EXERCISE 2: Line Visual (V)
+Select these 3 lines and indent (V2j>):
+
+function example() {
+const x = 1;
+return x;
+}
+
+
+EXERCISE 3: Block Visual (Ctrl-v)
+Add "// " to comment these lines (Ctrl-v, 3j, I, //, Space, Esc):
+
+const a = 1;
+const b = 2;
+const c = 3;
+const d = 4;
+
+Remove the first 4 characters from each line (Ctrl-v, 3j, 3l, d):
+
+----line one
+----line two
+----line three
+----line four
+
+
+EXERCISE 4: Block Insert at End
+Add ";" to end of these lines (Ctrl-v, 3j, $, A, ;, Esc):
+
+const name = "test"
+const age = 25
+const active = true
+const role = "admin"
+
+
+EXERCISE 5: Reselect (gv)
+Select this paragraph (vip), indent it (>), then reselect (gv) and indent again:
+
+This is a paragraph
+that should be indented
+multiple times using
+gv to reselect.
+
+
+EXERCISE 6: Visual + Text Objects
+Use viw to select word, vi" to select in quotes, vip for paragraph:
+
+Select this_word here.
+Select "everything in these quotes" quickly.
+
+Select this whole paragraph
+including all of its lines
+using a single command vip.
+
+
+EXERCISE 7: Visual Operations
+Select and uppercase (viwU): make this loud
+Select and lowercase (viwu): MAKE THIS QUIET
+Select and toggle case (viw~): MiXeD CaSe
